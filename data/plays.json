@@ -1,0 +1,20 @@
+{
+  "plays": [
+    {
+      "id": "play123456",
+      "title": "Гамлет",
+      "duration": 180,
+      "isPremiere": false,
+      "premiereDate": "10.01.2023",
+      "actors": ["actor123456", "actor789012"]
+    },
+    {
+      "id": "play789012",
+      "title": "Ромео и Джульетта",
+      "duration": 150,
+      "isPremiere": true,
+      "premiereDate": "01.03.2024",
+      "actors": ["actor123456", "actor789012"]
+    }
+  ]
+}

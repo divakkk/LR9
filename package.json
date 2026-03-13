@@ -1,0 +1,13 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Minimalistic web framework for Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["framework", "http", "router"],
+  "author": "",
+  "license": "ISC"
+}
